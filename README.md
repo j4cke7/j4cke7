@@ -8,6 +8,24 @@
 กดชื่อเกมเพื่อดูรายละเอียด หรือกดดาวน์โหลดได้เลย
 
 <details>
+<summary><b>Chained Beasts ภาษาไทย</b> · รุ่น 1.0.10 · <a href="https://github.com/j4cke7/chained-beasts-thai">⬇️&nbsp;ดาวน์โหลด</a></summary>
+
+<a href="https://github.com/j4cke7/chained-beasts-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3569420/library_hero.jpg" alt="Chained Beasts" width="100%"></a>
+
+ใช้แทนภาษา English ในเกม ภาษาอื่นยังเลือกได้
+
+รุ่น 1.0.10 · Steam (Windows) · อัปเดต 3 ธ.ค. 2569
+
+เลือก ZIP ตาม Steam branch ที่ติดตั้งอยู่ (Steam > คลิกขวาที่เกม > Properties > Betas) ตัวติดตั้งไม่ยอมลงบน build อื่น
+
+- <a href="https://github.com/j4cke7/chained-beasts-thai/releases/download/v1.0.10-build26935803/Chained-Beasts-Thai-replace-en-26935803-v1.0.10.zip">Chained-Beasts-Thai-replace-en-26935803-v1.0.10.zip</a> (1.0 MiB) สำหรับ Steam branch <code>beta</code> build 26935803
+- <a href="https://github.com/j4cke7/chained-beasts-thai/releases/download/v1.0.10-build26935803/Chained-Beasts-Thai-replace-en-26940440-v1.0.10.zip">Chained-Beasts-Thai-replace-en-26940440-v1.0.10.zip</a> (1.0 MiB) สำหรับ Steam branch <code>public</code> build 26940440
+
+[หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/chained-beasts-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/3569420/Chained_Beasts/)
+
+</details>
+
+<details>
 <summary><b>Queen's Domain ภาษาไทย</b> · รุ่น 1.0.2 · <a href="https://github.com/j4cke7/queens-domain-thai/releases/download/v1.0.2-build26663759/Queens-Domain-Thai-build26663759-v1.0.2.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
 
 <a href="https://github.com/j4cke7/queens-domain-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/library_hero.jpg" alt="Queen's Domain" width="100%"></a>
@@ -17,24 +35,6 @@
 รุ่น 1.0.2 · Steam (Windows) build 26663759 · อัปเดต 1 ธ.ค. 2569
 
 **[⬇️ ดาวน์โหลด (.zip, 1.3 MiB)](https://github.com/j4cke7/queens-domain-thai/releases/download/v1.0.2-build26663759/Queens-Domain-Thai-build26663759-v1.0.2.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/queens-domain-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/1799840/Queen's_Domain/)
-
-</details>
-
-<details>
-<summary><b>Chained Beasts ภาษาไทย</b> · รุ่น 1.0.9 · <a href="https://github.com/j4cke7/chained-beasts-thai">⬇️&nbsp;ดาวน์โหลด</a></summary>
-
-<a href="https://github.com/j4cke7/chained-beasts-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3569420/library_hero.jpg" alt="Chained Beasts" width="100%"></a>
-
-ใช้แทนภาษา English ในเกม ภาษาอื่นยังเลือกได้
-
-รุ่น 1.0.9 · Steam (Windows) · อัปเดต 22 พ.ย. 2569
-
-เลือก ZIP ตาม Steam branch ที่ติดตั้งอยู่ (Steam > คลิกขวาที่เกม > Properties > Betas) ตัวติดตั้งไม่ยอมลงบน build อื่น
-
-- <a href="https://github.com/j4cke7/chained-beasts-thai/releases/download/v1.0.9-build26805118/Chained-Beasts-Thai-replace-en-26805118-v1.0.9.zip">Chained-Beasts-Thai-replace-en-26805118-v1.0.9.zip</a> (1.0 MiB) สำหรับ Steam branch <code>beta</code> build 26805118
-- <a href="https://github.com/j4cke7/chained-beasts-thai/releases/download/v1.0.9-build26805118/Chained-Beasts-Thai-replace-en-26775394-v1.0.9.zip">Chained-Beasts-Thai-replace-en-26775394-v1.0.9.zip</a> (941 KiB) สำหรับ Steam branch <code>public</code> build 26775394
-
-[หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/chained-beasts-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/3569420/Chained_Beasts/)
 
 </details>
 
