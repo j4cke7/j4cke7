@@ -1,11 +1,24 @@
 <h1 align="center">ม็อดแปลไทยสำหรับเกม | Thai Game Mods</h1>
 
-<p align="center">รวมม็อดภาษาไทยจากแฟนเกม สำหรับเกมบน Steam (Windows) ดาวน์โหลดฟรี ตอนนี้มี <b>4 เกม</b><br>
+<p align="center">รวมม็อดภาษาไทยจากแฟนเกม สำหรับเกมบน Steam (Windows) ดาวน์โหลดฟรี ตอนนี้มี <b>5 เกม</b><br>
 <sub>Fan-made Thai translation mods for Steam games on Windows.</sub></p>
 
 ## เกมทั้งหมด
 
 กดชื่อเกมเพื่อดูรายละเอียด หรือกดดาวน์โหลดได้เลย
+
+<details>
+<summary><b>Lunacid ภาษาไทย</b> · รุ่น 1.0.0 · <a href="https://github.com/j4cke7/lunacid-thai/releases/download/v1.0.0-build24780950/Lunacid-Thai-build24780950-v1.0.0.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
+
+<a href="https://github.com/j4cke7/lunacid-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1745510/library_hero.jpg" alt="Lunacid" width="100%"></a>
+
+เพิ่มภาษาไทยเป็นภาษาใหม่ ภาษาเดิมยังเลือกได้
+
+รุ่น 1.0.0 · Steam (Windows) build 24780950 · อัปเดต 6 ธ.ค. 2569
+
+**[⬇️ ดาวน์โหลด (.zip, 1.6 MiB)](https://github.com/j4cke7/lunacid-thai/releases/download/v1.0.0-build24780950/Lunacid-Thai-build24780950-v1.0.0.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/lunacid-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/1745510/Lunacid/)
+
+</details>
 
 <details>
 <summary><b>Chained Beasts ภาษาไทย</b> · รุ่น 1.0.11 · <a href="https://github.com/j4cke7/chained-beasts-thai">⬇️&nbsp;ดาวน์โหลด</a></summary>
