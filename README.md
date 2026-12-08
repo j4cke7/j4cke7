@@ -8,6 +8,24 @@
 กดชื่อเกมเพื่อดูรายละเอียด หรือกดดาวน์โหลดได้เลย
 
 <details>
+<summary><b>Chained Beasts ภาษาไทย</b> · รุ่น 1.0.12 · <a href="https://github.com/j4cke7/chained-beasts-thai">⬇️&nbsp;ดาวน์โหลด</a></summary>
+
+<a href="https://github.com/j4cke7/chained-beasts-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3569420/library_hero.jpg" alt="Chained Beasts" width="100%"></a>
+
+ใช้แทนภาษา English ในเกม ภาษาอื่นยังเลือกได้
+
+รุ่น 1.0.12 · Steam (Windows) · อัปเดต 8 ธ.ค. 2569
+
+เลือก ZIP ตาม Steam branch ที่ติดตั้งอยู่ (Steam > คลิกขวาที่เกม > Properties > Betas) ตัวติดตั้งไม่ยอมลงบน build อื่น
+
+- <a href="https://github.com/j4cke7/chained-beasts-thai/releases/download/v1.0.12-build27223129/Chained-Beasts-Thai-replace-en-27223129-v1.0.12.zip">Chained-Beasts-Thai-replace-en-27223129-v1.0.12.zip</a> (1.0 MiB) สำหรับ Steam branch <code>beta</code> build 27223129
+- <a href="https://github.com/j4cke7/chained-beasts-thai/releases/download/v1.0.12-build27223129/Chained-Beasts-Thai-replace-en-26940440-v1.0.12.zip">Chained-Beasts-Thai-replace-en-26940440-v1.0.12.zip</a> (1.0 MiB) สำหรับ Steam branch <code>public</code> build 26940440
+
+[หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/chained-beasts-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/3569420/Chained_Beasts/)
+
+</details>
+
+<details>
 <summary><b>Virtue and a Sledgehammer ภาษาไทย</b> · รุ่น 1.0.0 · <a href="https://github.com/j4cke7/virtue-and-a-sledgehammer-thai/releases/download/v1.0.0-build26488094/Virtue-and-a-Sledgehammer-Thai-build26488094-v1.0.0.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
 
 <a href="https://github.com/j4cke7/virtue-and-a-sledgehammer-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3743260/library_hero.jpg" alt="Virtue and a Sledgehammer" width="100%"></a>
@@ -30,24 +48,6 @@
 รุ่น 1.0.0 · Steam (Windows) build 24780950 · อัปเดต 6 ธ.ค. 2569
 
 **[⬇️ ดาวน์โหลด (.zip, 1.6 MiB)](https://github.com/j4cke7/lunacid-thai/releases/download/v1.0.0-build24780950/Lunacid-Thai-build24780950-v1.0.0.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/lunacid-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/1745510/Lunacid/)
-
-</details>
-
-<details>
-<summary><b>Chained Beasts ภาษาไทย</b> · รุ่น 1.0.11 · <a href="https://github.com/j4cke7/chained-beasts-thai">⬇️&nbsp;ดาวน์โหลด</a></summary>
-
-<a href="https://github.com/j4cke7/chained-beasts-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3569420/library_hero.jpg" alt="Chained Beasts" width="100%"></a>
-
-ใช้แทนภาษา English ในเกม ภาษาอื่นยังเลือกได้
-
-รุ่น 1.0.11 · Steam (Windows) · อัปเดต 5 ธ.ค. 2569
-
-เลือก ZIP ตาม Steam branch ที่ติดตั้งอยู่ (Steam > คลิกขวาที่เกม > Properties > Betas) ตัวติดตั้งไม่ยอมลงบน build อื่น
-
-- <a href="https://github.com/j4cke7/chained-beasts-thai/releases/download/v1.0.11-build27144663/Chained-Beasts-Thai-replace-en-27144663-v1.0.11.zip">Chained-Beasts-Thai-replace-en-27144663-v1.0.11.zip</a> (1.0 MiB) สำหรับ Steam branch <code>beta</code> build 27144663
-- <a href="https://github.com/j4cke7/chained-beasts-thai/releases/download/v1.0.11-build27144663/Chained-Beasts-Thai-replace-en-26940440-v1.0.11.zip">Chained-Beasts-Thai-replace-en-26940440-v1.0.11.zip</a> (1.0 MiB) สำหรับ Steam branch <code>public</code> build 26940440
-
-[หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/chained-beasts-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/3569420/Chained_Beasts/)
 
 </details>
 
