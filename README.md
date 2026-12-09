@@ -1,11 +1,24 @@
 <h1 align="center">ม็อดแปลไทยสำหรับเกม | Thai Game Mods</h1>
 
-<p align="center">รวมม็อดภาษาไทยจากแฟนเกม สำหรับเกมบน Steam (Windows) ดาวน์โหลดฟรี ตอนนี้มี <b>6 เกม</b><br>
+<p align="center">รวมม็อดภาษาไทยจากแฟนเกม สำหรับเกมบน Steam (Windows) ดาวน์โหลดฟรี ตอนนี้มี <b>7 เกม</b><br>
 <sub>Fan-made Thai translation mods for Steam games on Windows.</sub></p>
 
 ## เกมทั้งหมด
 
 กดชื่อเกมเพื่อดูรายละเอียด หรือกดดาวน์โหลดได้เลย
+
+<details>
+<summary><b>Metal Garden ภาษาไทย</b> · รุ่น 1.0.0 · <a href="https://github.com/j4cke7/metal-garden-thai/releases/download/v1.0.0-build25346902/Metal-Garden-Thai-build25346902-v1.0.0.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
+
+<a href="https://github.com/j4cke7/metal-garden-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3539440/library_hero.jpg" alt="Metal Garden" width="100%"></a>
+
+เปลี่ยนข้อความภาษาอังกฤษในเกมเป็นภาษาไทย ถอนม็อดแล้วกลับเป็นภาษาอังกฤษ
+
+รุ่น 1.0.0 · Steam (Windows) build 25346902 · อัปเดต 9 ธ.ค. 2569
+
+**[⬇️ ดาวน์โหลด (.zip, 1.7 MiB)](https://github.com/j4cke7/metal-garden-thai/releases/download/v1.0.0-build25346902/Metal-Garden-Thai-build25346902-v1.0.0.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/metal-garden-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/3539440/Metal_Garden/)
+
+</details>
 
 <details>
 <summary><b>Skate Story ภาษาไทย</b> · รุ่น 1.0.3 · <a href="https://github.com/j4cke7/skate-story-thai/releases/download/v1.0.3-build21628663/Skate-Story-Thai-build21628663-v1.0.3.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
