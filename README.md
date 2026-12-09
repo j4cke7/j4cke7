@@ -8,6 +8,19 @@
 กดชื่อเกมเพื่อดูรายละเอียด หรือกดดาวน์โหลดได้เลย
 
 <details>
+<summary><b>Queen's Domain ภาษาไทย</b> · รุ่น 1.0.3 · <a href="https://github.com/j4cke7/queens-domain-thai/releases/download/v1.0.3-build26663759/Queens-Domain-Thai-build26663759-v1.0.3.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
+
+<a href="https://github.com/j4cke7/queens-domain-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/library_hero.jpg" alt="Queen's Domain" width="100%"></a>
+
+เพิ่มภาษาไทยเป็นภาษาใหม่ ภาษาเดิมยังเลือกได้
+
+รุ่น 1.0.3 · Steam (Windows) build 26663759 · อัปเดต 9 ธ.ค. 2569
+
+**[⬇️ ดาวน์โหลด (.zip, 1.3 MiB)](https://github.com/j4cke7/queens-domain-thai/releases/download/v1.0.3-build26663759/Queens-Domain-Thai-build26663759-v1.0.3.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/queens-domain-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/1799840/Queen's_Domain/)
+
+</details>
+
+<details>
 <summary><b>Chained Beasts ภาษาไทย</b> · รุ่น 1.0.12 · <a href="https://github.com/j4cke7/chained-beasts-thai">⬇️&nbsp;ดาวน์โหลด</a></summary>
 
 <a href="https://github.com/j4cke7/chained-beasts-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3569420/library_hero.jpg" alt="Chained Beasts" width="100%"></a>
@@ -48,19 +61,6 @@
 รุ่น 1.0.0 · Steam (Windows) build 24780950 · อัปเดต 6 ธ.ค. 2569
 
 **[⬇️ ดาวน์โหลด (.zip, 1.6 MiB)](https://github.com/j4cke7/lunacid-thai/releases/download/v1.0.0-build24780950/Lunacid-Thai-build24780950-v1.0.0.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/lunacid-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/1745510/Lunacid/)
-
-</details>
-
-<details>
-<summary><b>Queen's Domain ภาษาไทย</b> · รุ่น 1.0.2 · <a href="https://github.com/j4cke7/queens-domain-thai/releases/download/v1.0.2-build26663759/Queens-Domain-Thai-build26663759-v1.0.2.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
-
-<a href="https://github.com/j4cke7/queens-domain-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/library_hero.jpg" alt="Queen's Domain" width="100%"></a>
-
-เพิ่มภาษาไทยเป็นภาษาใหม่ ภาษาเดิมยังเลือกได้
-
-รุ่น 1.0.2 · Steam (Windows) build 26663759 · อัปเดต 1 ธ.ค. 2569
-
-**[⬇️ ดาวน์โหลด (.zip, 1.3 MiB)](https://github.com/j4cke7/queens-domain-thai/releases/download/v1.0.2-build26663759/Queens-Domain-Thai-build26663759-v1.0.2.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/queens-domain-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/1799840/Queen's_Domain/)
 
 </details>
 
