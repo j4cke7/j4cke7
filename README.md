@@ -8,6 +8,19 @@
 กดชื่อเกมเพื่อดูรายละเอียด หรือกดดาวน์โหลดได้เลย
 
 <details>
+<summary><b>Skate Story ภาษาไทย</b> · รุ่น 1.0.3 · <a href="https://github.com/j4cke7/skate-story-thai/releases/download/v1.0.3-build21628663/Skate-Story-Thai-build21628663-v1.0.3.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
+
+<a href="https://github.com/j4cke7/skate-story-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1263240/library_hero.jpg" alt="Skate Story" width="100%"></a>
+
+เพิ่มภาษาไทยเป็นภาษาใหม่ ภาษาเดิมยังเลือกได้
+
+รุ่น 1.0.3 · Steam (Windows) build 21628663 · อัปเดต 9 ธ.ค. 2569
+
+**[⬇️ ดาวน์โหลด (.zip, 1.6 MiB)](https://github.com/j4cke7/skate-story-thai/releases/download/v1.0.3-build21628663/Skate-Story-Thai-build21628663-v1.0.3.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/skate-story-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/1263240/Skate_Story/)
+
+</details>
+
+<details>
 <summary><b>Lunacid ภาษาไทย</b> · รุ่น 1.0.1 · <a href="https://github.com/j4cke7/lunacid-thai/releases/download/v1.0.1-build24780950/Lunacid-Thai-build24780950-v1.0.1.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
 
 <a href="https://github.com/j4cke7/lunacid-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1745510/library_hero.jpg" alt="Lunacid" width="100%"></a>
@@ -61,19 +74,6 @@
 รุ่น 1.0.0 · Steam (Windows) build 26488094 · อัปเดต 8 ธ.ค. 2569
 
 **[⬇️ ดาวน์โหลด (.zip, 9.7 MiB)](https://github.com/j4cke7/virtue-and-a-sledgehammer-thai/releases/download/v1.0.0-build26488094/Virtue-and-a-Sledgehammer-Thai-build26488094-v1.0.0.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/virtue-and-a-sledgehammer-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/3743260/Virtue_and_a_Sledgehammer/)
-
-</details>
-
-<details>
-<summary><b>Skate Story ภาษาไทย</b> · รุ่น 1.0.2 · <a href="https://github.com/j4cke7/skate-story-thai/releases/download/v1.0.2-build21628663/Skate-Story-Thai-build21628663.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
-
-<a href="https://github.com/j4cke7/skate-story-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1263240/library_hero.jpg" alt="Skate Story" width="100%"></a>
-
-เพิ่มภาษาไทยเป็นภาษาใหม่ ภาษาเดิมยังเลือกได้
-
-รุ่น 1.0.2 · Steam (Windows) build 21628663 · อัปเดต 28 ต.ค. 2569
-
-**[⬇️ ดาวน์โหลด (.zip, 1.6 MiB)](https://github.com/j4cke7/skate-story-thai/releases/download/v1.0.2-build21628663/Skate-Story-Thai-build21628663.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/skate-story-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/1263240/Skate_Story/)
 
 </details>
 
