@@ -1,11 +1,24 @@
 <h1 align="center">ม็อดแปลไทยสำหรับเกม | Thai Game Mods</h1>
 
-<p align="center">รวมม็อดภาษาไทยจากแฟนเกม สำหรับเกมบน Steam (Windows) ดาวน์โหลดฟรี ตอนนี้มี <b>7 เกม</b><br>
+<p align="center">รวมม็อดภาษาไทยจากแฟนเกม สำหรับเกมบน Steam (Windows) ดาวน์โหลดฟรี ตอนนี้มี <b>8 เกม</b><br>
 <sub>Fan-made Thai translation mods for Steam games on Windows.</sub></p>
 
 ## เกมทั้งหมด
 
 กดชื่อเกมเพื่อดูรายละเอียด หรือกดดาวน์โหลดได้เลย
+
+<details>
+<summary><b>BloodRayne 2: Terminal Cut ภาษาไทย</b> · รุ่น 1.0.0 · <a href="https://github.com/j4cke7/bloodrayne-2-thai/releases/download/v1.0.0-build9936193/BloodRayne-2-Thai-build9936193-v1.0.0.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
+
+<a href="https://github.com/j4cke7/bloodrayne-2-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373550/library_hero.jpg" alt="BloodRayne 2: Terminal Cut" width="100%"></a>
+
+เปลี่ยนภาษาอิตาลีในเกมเป็นภาษาไทย ตัวติดตั้งตั้งเกมเป็นภาษาไทยให้เอง ถอนม็อดแล้วกลับเป็นภาษาเดิม
+
+รุ่น 1.0.0 · Steam (Windows) build 9936193 · อัปเดต 14 ธ.ค. 2569
+
+**[⬇️ ดาวน์โหลด (.zip, 838 KiB)](https://github.com/j4cke7/bloodrayne-2-thai/releases/download/v1.0.0-build9936193/BloodRayne-2-Thai-build9936193-v1.0.0.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/bloodrayne-2-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/1373550/BloodRayne_2:_Terminal_Cut/)
+
+</details>
 
 <details>
 <summary><b>Arctic Eggs ภาษาไทย</b> · รุ่น 1.0.2 · <a href="https://github.com/j4cke7/arctic-eggs-thai/releases/download/v1.0.2-build18492481/Arctic-Eggs-Thai-replace-en-build18492481-v1.0.2.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
