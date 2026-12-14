@@ -8,6 +8,19 @@
 กดชื่อเกมเพื่อดูรายละเอียด หรือกดดาวน์โหลดได้เลย
 
 <details>
+<summary><b>Arctic Eggs ภาษาไทย</b> · รุ่น 1.0.2 · <a href="https://github.com/j4cke7/arctic-eggs-thai/releases/download/v1.0.2-build18492481/Arctic-Eggs-Thai-replace-en-build18492481-v1.0.2.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
+
+<a href="https://github.com/j4cke7/arctic-eggs-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2763670/library_hero.jpg" alt="Arctic Eggs" width="100%"></a>
+
+ใช้แทนภาษา English ในเกม ภาษาอื่นยังเลือกได้
+
+รุ่น 1.0.2 · Steam (Windows) build 18492481 · อัปเดต 14 ธ.ค. 2569
+
+**[⬇️ ดาวน์โหลด (.zip, 275 KiB)](https://github.com/j4cke7/arctic-eggs-thai/releases/download/v1.0.2-build18492481/Arctic-Eggs-Thai-replace-en-build18492481-v1.0.2.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/arctic-eggs-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/2763670/Arctic_Eggs/)
+
+</details>
+
+<details>
 <summary><b>Metal Garden ภาษาไทย</b> · รุ่น 1.0.0 · <a href="https://github.com/j4cke7/metal-garden-thai/releases/download/v1.0.0-build25346902/Metal-Garden-Thai-build25346902-v1.0.0.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
 
 <a href="https://github.com/j4cke7/metal-garden-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3539440/library_hero.jpg" alt="Metal Garden" width="100%"></a>
@@ -87,19 +100,6 @@
 รุ่น 1.0.0 · Steam (Windows) build 26488094 · อัปเดต 8 ธ.ค. 2569
 
 **[⬇️ ดาวน์โหลด (.zip, 9.7 MiB)](https://github.com/j4cke7/virtue-and-a-sledgehammer-thai/releases/download/v1.0.0-build26488094/Virtue-and-a-Sledgehammer-Thai-build26488094-v1.0.0.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/virtue-and-a-sledgehammer-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/3743260/Virtue_and_a_Sledgehammer/)
-
-</details>
-
-<details>
-<summary><b>Arctic Eggs ภาษาไทย</b> · รุ่น 1.0.1 · <a href="https://github.com/j4cke7/arctic-eggs-thai/releases/download/v1.0.1-build18492481/Arctic-Eggs-Thai-replace-en-build18492481.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
-
-<a href="https://github.com/j4cke7/arctic-eggs-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2763670/library_hero.jpg" alt="Arctic Eggs" width="100%"></a>
-
-ใช้แทนภาษา English ในเกม ภาษาอื่นยังเลือกได้
-
-รุ่น 1.0.1 · Steam (Windows) build 18492481 · อัปเดต 28 ต.ค. 2569
-
-**[⬇️ ดาวน์โหลด (.zip, 272 KiB)](https://github.com/j4cke7/arctic-eggs-thai/releases/download/v1.0.1-build18492481/Arctic-Eggs-Thai-replace-en-build18492481.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/arctic-eggs-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/2763670/Arctic_Eggs/)
 
 </details>
 
