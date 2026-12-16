@@ -8,15 +8,15 @@
 กดชื่อเกมเพื่อดูรายละเอียด หรือกดดาวน์โหลดได้เลย
 
 <details>
-<summary><b>BloodRayne 2: Terminal Cut ภาษาไทย</b> · รุ่น 1.0.0 · <a href="https://github.com/j4cke7/bloodrayne-2-thai/releases/download/v1.0.0-build9936193/BloodRayne-2-Thai-build9936193-v1.0.0.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
+<summary><b>BloodRayne 2: Terminal Cut ภาษาไทย</b> · รุ่น 1.0.1 · <a href="https://github.com/j4cke7/bloodrayne-2-thai/releases/download/v1.0.1-build9936193/BloodRayne-2-Thai-build9936193-v1.0.1.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
 
 <a href="https://github.com/j4cke7/bloodrayne-2-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373550/library_hero.jpg" alt="BloodRayne 2: Terminal Cut" width="100%"></a>
 
 เปลี่ยนภาษาอิตาลีในเกมเป็นภาษาไทย ตัวติดตั้งตั้งเกมเป็นภาษาไทยให้เอง ถอนม็อดแล้วกลับเป็นภาษาเดิม
 
-รุ่น 1.0.0 · Steam (Windows) build 9936193 · อัปเดต 14 ธ.ค. 2569
+รุ่น 1.0.1 · Steam (Windows) build 9936193 · อัปเดต 16 ธ.ค. 2569
 
-**[⬇️ ดาวน์โหลด (.zip, 838 KiB)](https://github.com/j4cke7/bloodrayne-2-thai/releases/download/v1.0.0-build9936193/BloodRayne-2-Thai-build9936193-v1.0.0.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/bloodrayne-2-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/1373550/BloodRayne_2:_Terminal_Cut/)
+**[⬇️ ดาวน์โหลด (.zip, 840 KiB)](https://github.com/j4cke7/bloodrayne-2-thai/releases/download/v1.0.1-build9936193/BloodRayne-2-Thai-build9936193-v1.0.1.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/bloodrayne-2-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/1373550/BloodRayne_2:_Terminal_Cut/)
 
 </details>
 
