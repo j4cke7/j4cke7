@@ -1,11 +1,24 @@
 <h1 align="center">ม็อดแปลไทยสำหรับเกม | Thai Game Mods</h1>
 
-<p align="center">รวมม็อดภาษาไทยจากแฟนเกม สำหรับเกมบน Steam (Windows) ดาวน์โหลดฟรี ตอนนี้มี <b>8 เกม</b><br>
+<p align="center">รวมม็อดภาษาไทยจากแฟนเกม สำหรับเกมบน Steam (Windows) ดาวน์โหลดฟรี ตอนนี้มี <b>9 เกม</b><br>
 <sub>Fan-made Thai translation mods for Steam games on Windows.</sub></p>
 
 ## เกมทั้งหมด
 
 กดชื่อเกมเพื่อดูรายละเอียด หรือกดดาวน์โหลดได้เลย
+
+<details>
+<summary><b>BloodRayne: Terminal Cut ภาษาไทย</b> · รุ่น 1.0.0 · <a href="https://github.com/j4cke7/bloodrayne-1-thai/releases/download/v1.0.0-build9872371/BloodRayne-1-Thai-build9872371-v1.0.0.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
+
+<a href="https://github.com/j4cke7/bloodrayne-1-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373510/library_hero.jpg" alt="BloodRayne: Terminal Cut" width="100%"></a>
+
+เปลี่ยนภาษาอังกฤษในเกมเป็นภาษาไทย พร้อมซับไตเติลบทสนทนาระหว่างเล่นและวิดีโอที่มีเสียงพูด ถอนม็อดแล้วกลับเป็นภาษาอังกฤษเหมือนเดิม
+
+รุ่น 1.0.0 · Steam (Windows) build 9872371 · อัปเดต 18 ธ.ค. 2569
+
+**[⬇️ ดาวน์โหลด (.zip, 123 KiB)](https://github.com/j4cke7/bloodrayne-1-thai/releases/download/v1.0.0-build9872371/BloodRayne-1-Thai-build9872371-v1.0.0.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/bloodrayne-1-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/1373510/BloodRayne:_Terminal_Cut/)
+
+</details>
 
 <details>
 <summary><b>BloodRayne 2: Terminal Cut ภาษาไทย</b> · รุ่น 1.0.1 · <a href="https://github.com/j4cke7/bloodrayne-2-thai/releases/download/v1.0.1-build9936193/BloodRayne-2-Thai-build9936193-v1.0.1.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
