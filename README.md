@@ -8,6 +8,19 @@
 กดชื่อเกมเพื่อดูรายละเอียด หรือกดดาวน์โหลดได้เลย
 
 <details>
+<summary><b>Metal Garden ภาษาไทย</b> · รุ่น 1.0.1 · <a href="https://github.com/j4cke7/metal-garden-thai/releases/download/v1.0.1-build27420086/Metal-Garden-Thai-build27420086-v1.0.1.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
+
+<a href="https://github.com/j4cke7/metal-garden-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3539440/library_hero.jpg" alt="Metal Garden" width="100%"></a>
+
+เปลี่ยนข้อความภาษาอังกฤษในเกมเป็นภาษาไทย ถอนม็อดแล้วกลับเป็นภาษาอังกฤษ
+
+รุ่น 1.0.1 · Steam (Windows) build 27420086 · อัปเดต 19 ธ.ค. 2569
+
+**[⬇️ ดาวน์โหลด (.zip, 1.7 MiB)](https://github.com/j4cke7/metal-garden-thai/releases/download/v1.0.1-build27420086/Metal-Garden-Thai-build27420086-v1.0.1.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/metal-garden-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/3539440/Metal_Garden/)
+
+</details>
+
+<details>
 <summary><b>BloodRayne: Terminal Cut ภาษาไทย</b> · รุ่น 1.0.0 · <a href="https://github.com/j4cke7/bloodrayne-1-thai/releases/download/v1.0.0-build9872371/BloodRayne-1-Thai-build9872371-v1.0.0.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
 
 <a href="https://github.com/j4cke7/bloodrayne-1-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373510/library_hero.jpg" alt="BloodRayne: Terminal Cut" width="100%"></a>
@@ -43,19 +56,6 @@
 รุ่น 1.0.2 · Steam (Windows) build 18492481 · อัปเดต 14 ธ.ค. 2569
 
 **[⬇️ ดาวน์โหลด (.zip, 275 KiB)](https://github.com/j4cke7/arctic-eggs-thai/releases/download/v1.0.2-build18492481/Arctic-Eggs-Thai-replace-en-build18492481-v1.0.2.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/arctic-eggs-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/2763670/Arctic_Eggs/)
-
-</details>
-
-<details>
-<summary><b>Metal Garden ภาษาไทย</b> · รุ่น 1.0.0 · <a href="https://github.com/j4cke7/metal-garden-thai/releases/download/v1.0.0-build25346902/Metal-Garden-Thai-build25346902-v1.0.0.zip">⬇️&nbsp;ดาวน์โหลด</a></summary>
-
-<a href="https://github.com/j4cke7/metal-garden-thai"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3539440/library_hero.jpg" alt="Metal Garden" width="100%"></a>
-
-เปลี่ยนข้อความภาษาอังกฤษในเกมเป็นภาษาไทย ถอนม็อดแล้วกลับเป็นภาษาอังกฤษ
-
-รุ่น 1.0.0 · Steam (Windows) build 25346902 · อัปเดต 9 ธ.ค. 2569
-
-**[⬇️ ดาวน์โหลด (.zip, 1.7 MiB)](https://github.com/j4cke7/metal-garden-thai/releases/download/v1.0.0-build25346902/Metal-Garden-Thai-build25346902-v1.0.0.zip)** · [หน้าม็อดและวิธีติดตั้ง](https://github.com/j4cke7/metal-garden-thai) · [หน้าเกมบน Steam](https://store.steampowered.com/app/3539440/Metal_Garden/)
 
 </details>
 
